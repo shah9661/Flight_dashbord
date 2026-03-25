@@ -84,7 +84,7 @@ elif user_option == 'Analytics':
 else:
     st.title('About the Project')
     st.write("""
-    This project analyzes flight data stored in **Azure SQL Database**.
+    This project analyzes flight data stored in **Postgre SQL Database**.
     
     Features:
     - Search flights by source and destination
